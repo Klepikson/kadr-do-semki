@@ -1,0 +1,13 @@
+{
+  "name": "kadr-do-semki",
+  "private": true,
+  "scripts": {
+    "build": "esbuild renderer.mjs --bundle --format=esm --minify --legal-comments=inline --outfile=renderer.bundle.js"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
